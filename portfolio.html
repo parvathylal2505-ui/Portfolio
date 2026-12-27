@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Parvathy Lal, data analyst portfolio</title>
+<meta name="description" content="Parvathy Lal’s data analyst portfolio: education, skills, projects and contact details.">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=DM+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eef7f0;--card:#fff;--ink:#0f3329;--soft:#46675c;--hot:#c4431f;--sun:#f2b233;--leaf:#1d7a5f;color-scheme:light dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root{--bg:#0e2a22;--card:#153a2f;--ink:#ecf7ef;--soft:#a9c9bb;--hot:#ff8a63;--leaf:#5fd0a8}}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "DM Sans",system-ui,sans-serif}
+main{max-width:920px;margin:auto;padding:24px 22px 60px}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.1;margin:0}
+h1{font-size:clamp(3rem,11vw,6.5rem);margin:24px 0 10px}
+h2{font-size:2.2rem;margin:80px 0 20px}
+p{margin:0 0 12px;color:var(--soft);max-width:62ch}
+a{color:var(--leaf);font-weight:600}
+nav{display:flex;gap:20px;flex-wrap:wrap}
+.photo{display:block;width:170px;height:170px;border-radius:50%;object-fit:cover;object-position:top;margin-top:32px;border:5px solid var(--sun)}
+#role{font:600 1.4rem Fraunces,serif;color:var(--hot);min-height:1.7em}
+#role span{display:inline-block;animation:up .5s}
+@keyframes up{from{opacity:0;transform:translateY(14px)}}
+canvas{display:block;width:100%;height:280px;margin:20px 0;cursor:pointer}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+.card{background:var(--card);border-radius:6px 28px;padding:22px}
+details{background:var(--card);border-radius:6px 28px;padding:20px 22px;margin-bottom:14px;border-left:8px solid var(--sun)}
+summary{cursor:pointer;font:600 1.5rem Fraunces,serif}
+details[open] div{animation:up .4s;margin-top:10px}
+.btn{font:inherit;font-weight:600;background:var(--ink);color:var(--bg);border:0;border-radius:30px;padding:10px 22px;cursor:pointer}
+:focus-visible{outline:3px solid var(--hot);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<main>
+<nav aria-label="Main"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
+<img class="photo" src="photo.jpg" alt="Parvathy Lal">
+<h1>Parvathy Lal</h1>
+<div id="role">Aspiring data analyst</div>
+<p>BCA graduate in data analytics training. I clean, query and visualise data with Python, SQL, Tableau, Excel and Power BI. Open to entry-level roles and internships.</p>
+<canvas id="c" role="img" aria-label="Dots that scatter or sort into a bar chart"></canvas>
+<button class="btn" id="again">Scatter dots</button>
+
+<h2 id="about">About me</h2>
+<div class="grid">
+<div class="card"><h3>Data analytics training</h3><p>In progress: data cleaning, analysis, SQL, visualisation and reporting.</p></div>
+<div class="card"><h3>Bachelor of Computer Application</h3><p>Graduated, with a foundation in programming, databases and web technologies.</p></div>
+<div class="card"><h3>Career goal</h3><p>Analyse real business data and deliver clear dashboards and insights.</p></div>
+</div>
+
+<h2 id="skills">Skills</h2>
+<div class="grid">
+<div class="card"><h3>Data</h3><p>Python (pandas, NumPy), SQL (joins, subqueries, aggregations), MySQL, Advanced Excel (PivotTables, XLOOKUP, Power Query)</p></div>
+<div class="card"><h3>Visualisation</h3><p>Power BI (DAX, data modelling, dashboards), Tableau (interactive dashboards)</p></div>
+<div class="card"><h3>Tools</h3><p>Jupyter Notebook, MySQL Workbench, VS Code, GitHub, Canva, Word, PowerPoint, ChatGPT, Claude</p></div>
+<div class="card"><h3>Professional skills</h3><p>Problem solving, analytical thinking, communication, data cleaning, KPI reporting</p></div>
+</div>
+
+<h2 id="projects">Projects</h2>
+<details open><summary>Film Views and Ratings Analysis</summary><div><p>Analysis of audience trends and film performance using SQL and Power BI.</p><a href="https://github.com/parvathylal2505-ui/SQL-PowerBI/tree/main/Film%20Views%20%26%20Ratings%20Analysis" target="_blank" rel="noopener">View on GitHub</a></div></details>
+<details><summary>Power BI dashboards</summary><div><p>Fuel Sales and Price Dashboard, and HR Analytical Dashboard.</p><a href="https://github.com/parvathylal2505-ui/POWER-BI" target="_blank" rel="noopener">View on GitHub</a></div></details>
+<details><summary>Tableau dashboards</summary><div><p>Airline Dashboard and Olympic Dashboard.</p><a href="https://github.com/parvathylal2505-ui/TABLEAU" target="_blank" rel="noopener">View on GitHub</a></div></details>
+<details><summary>Excel analytics</summary><div><p>Actual vs Budget, Sales, Sample Superstore Sales and Spotify Tracks Analytics.</p><a href="https://github.com/parvathylal2505-ui/EXCEL" target="_blank" rel="noopener">View on GitHub</a></div></details>
+<details><summary>Res’Q’Drive (college web development main project)</summary><div><p>A Django web app for on-road vehicle assistance. Customers can find nearby mechanics and book EV charging slots. It has separate logins for customers, mechanics, EV stations and admin.</p><a href="https://github.com/parvathylal2505-ui/on_road-main" target="_blank" rel="noopener">View on GitHub</a></div></details>
+<details><summary>Mentora (college web development mini project)</summary><div><p>A PHP and MySQL education web app with separate areas for admin, teachers, students and parents. It includes notes, videos, exams, marks, attendance, doubts and chat.</p></div></details>
+
+<h2 id="contact">Let’s work together</h2>
+<p><a href="mailto:parvathylal2505@gmail.com">parvathylal2505@gmail.com</a></p>
+<p><button class="btn" id="copy">Copy email</button></p>
+<p><a href="https://github.com/parvathylal2505-ui" target="_blank" rel="noopener">GitHub</a> &nbsp; <a href="https://www.linkedin.com/in/parvathy-lal-572412326" target="_blank" rel="noopener">LinkedIn</a></p>
+</main>
+<script>
+const EMAIL="parvathylal2505@gmail.com";
+const still=matchMedia("(prefers-reduced-motion: reduce)").matches;
+const roles=["Aspiring data analyst","Python and SQL problem solver","Power BI and Tableau storyteller","Excel dashboard builder","Data cleaning enthusiast","Turning raw data into insights"];
+let r=0;
+if(!still)setInterval(()=>{r=(r+1)%roles.length;const s=document.createElement("span");s.textContent=roles[r];document.getElementById("role").replaceChildren(s)},2600);
+document.getElementById("copy").onclick=async e=>{const b=e.target;try{await navigator.clipboard.writeText(EMAIL);b.textContent="Copied"}catch(_){b.textContent="Select the address above"}};
+
+const cv=document.getElementById("c"),x=cv.getContext("2d"),H=280;
+const bars=[6,9,8,13,12,18,22],dots=[];
+bars.forEach((h,i)=>{for(let k=0;k<h*3;k++)dots.push({i,k,a:Math.random(),b:Math.random(),x:Math.random()*600,y:Math.random()*H,s:.025+Math.random()*.05})});
+let W,sorted=still,timer;
+function size(){const d=devicePixelRatio||1;W=cv.clientWidth;cv.width=W*d;cv.height=H*d;x.setTransform(d,0,0,d,0,0);if(still)draw()}
+function draw(){
+  x.clearRect(0,0,W,H);
+  const css=getComputedStyle(document.documentElement),col=["--leaf","--sun","--hot"].map(n=>css.getPropertyValue(n));
+  const slot=W/bars.length,g=Math.min(12,slot/4.5);
+  for(const p of dots){
+    const tx=sorted?p.i*slot+slot/2+(p.k%3-1)*g:p.a*(W-12)+6,ty=sorted?H-8-Math.floor(p.k/3)*12:p.b*(H-12)+6;
+    const s=still?1:p.s;p.x+=(tx-p.x)*s;p.y+=(ty-p.y)*s;
+    x.fillStyle=col[p.i%3];x.beginPath();x.arc(p.x,p.y,Math.min(4.5,g/2.3),0,7);x.fill();
+  }
+}
+
+const btn=document.getElementById("again");
+function show(v){sorted=v;btn.textContent=v?"Scatter dots":"Sort dots";if(still)draw()}
+btn.onclick=()=>{
+  clearTimeout(timer);
+  if(sorted)dots.forEach(p=>{p.a=Math.random();p.b=Math.random()});
+  show(!sorted);
+};
+cv.onclick=btn.onclick;
+
+size();addEventListener("resize",size);
+show(still);
+if(!still){
+  timer=setTimeout(()=>show(true),1300);
+  (function loop(){draw();requestAnimationFrame(loop)})();
+}
+</script>
+</body>
+</html>
